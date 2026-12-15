@@ -1,4 +1,4 @@
-# NetShelt — Free Lua Scripts (1.21.11 Fabric)
+# NetShelt — Free Lua Scripts
 
 Official collection of free LuaJIT 2.1 scripts for **[NetShelt Ultra](https://netshelt.cc)** (Minecraft 1.21.11 Fabric).
 
