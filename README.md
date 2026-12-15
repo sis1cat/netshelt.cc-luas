@@ -8,7 +8,7 @@ Official collection of free LuaJIT 2.1 scripts for **[NetShelt Ultra](https://ne
 ## Links
 - **Website & Download:** https://netshelt.cc
 - **Lua Workshop (1-click cloud sync):** https://netshelt.cc/workshop
-- **LuaJIT 2.1 API Docs:** https://netshelt.cc/lua-api
+- **Lua API Docs:** https://netshelt.cc/lua-api
 
 ## How to Use
 1. **Cloud (recommended):** Subscribe to any script in the [Official Workshop](https://netshelt.cc/workshop) — it syncs into your client automatically.
