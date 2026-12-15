@@ -15,4 +15,5 @@ Official collection of free LuaJIT 2.1 scripts for **[NetShelt Ultra](https://ne
 2. **Manual:** Download any `.lua` file from this repository and place it in your NetShelt Lua folder, then reload scripts in the **Lua** tab.
 
 ## Included Scripts
-- **`script_name.lua`** — short 1-line description of what it does
+- **`solus-ui-v2-c3d561.lua`** — Custom HUD ported in the minimalist aesthetic of old-school Counter-Strike HvH. Preview:
+  <img width="1507" height="871" alt="image" src="https://github.com/user-attachments/assets/1af008c3-1c10-4cd1-98ac-f4fe045b6338" />
