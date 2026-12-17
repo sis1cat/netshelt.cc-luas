@@ -17,3 +17,5 @@ Official collection of free LuaJIT 2.1 scripts for **[NetShelt Ultra](https://ne
 ## Included Scripts
 - **`solus-ui-v2-c3d561.lua`** — Custom HUD ported in the minimalist aesthetic of old-school Counter-Strike HvH. Preview:
   <img width="1507" height="871" alt="image" src="https://github.com/user-attachments/assets/1af008c3-1c10-4cd1-98ac-f4fe045b6338" />
+- **`modular-hud-a37146.lua`** — Preview:
+  <img width="5120" height="1440" alt="image" src="https://github.com/user-attachments/assets/d699214a-2f8c-4f68-adb7-2ed99b1fe6a5" />
