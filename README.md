@@ -1,6 +1,6 @@
 # NetShelt — Free Lua Scripts
 
-Official collection of free LuaJIT 2.1 scripts for **[NetShelt Ultra](https://netshelt.cc)** (Minecraft 1.21.11 Fabric).
+Official collection of free LuaJIT 2.1 scripts for **[NetShelt](https://netshelt.cc)** (Minecraft 1.21.11 Fabric).
 
 > **Free 30-day Ultra key:** `2UM3-VV77-GLW8-EA58`  
 > Redeem it on your [Dashboard](https://netshelt.cc/dashboard) after signing up.
